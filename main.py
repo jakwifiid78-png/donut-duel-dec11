@@ -1,6 +1,7 @@
 import os
 
 # Donut Duel: Recipes Go Head to Head — make.fun entry
+# Final entry text.
 TEXT = """Brown-Butter Miso Honey Donuts (makes 12)
 Dough: 500g bread flour, 60g sugar, 10g instant yeast, 8g fine salt, 240ml milk warmed to 40C, 2 large eggs, 60g soft unsalted butter, 1 tsp vanilla.
 1. Whisk flour, sugar, yeast, salt. Add milk, eggs, vanilla; knead 5 minutes. Add butter gradually, knead 8 more minutes until smooth and elastic.
